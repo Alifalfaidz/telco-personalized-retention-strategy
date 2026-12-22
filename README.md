@@ -55,6 +55,18 @@ Using a separate campaign simulation (`4,000` treatment vs. `4,000` control, `AR
 
 ## Repository Structure
 
-```text
-├── Simulasi_Retensi_DigiTel.ipynb   # Reproducible Python simulation & evaluation notebook
-├── README.md                        # Project summary and documentation
+* `Simulasi_Retensi_DigiTel.ipynb` — Reproducible Python simulation & evaluation notebook
+* `README.md` — Project summary and documentation
+
+---
+
+## How to Run
+
+No external dataset or credentials are required—all synthetic data is generated in-memory with a fixed random seed (`seed = 44`).
+
+1. Clone this repository or open `Simulasi_Retensi_DigiTel.ipynb` in Jupyter / Google Colab.
+2. Install required libraries:
+   `pip install pandas numpy scipy scikit-learn matplotlib seaborn`
+3. Run all cells from top to bottom.
+
+*Tested on Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, SciPy 1.17.0, and scikit-learn 1.8.0.*
